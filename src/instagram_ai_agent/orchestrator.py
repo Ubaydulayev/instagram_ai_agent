@@ -800,7 +800,6 @@ class Orchestrator:
                 max_instances=1,
                 coalesce=True,
             )
-<<<<<<< HEAD
             # DM outreach disabled — cold messaging violates Meta policy and risks bans.
             # self.scheduler.add_job(
             #     self.job_dm,
@@ -809,15 +808,6 @@ class Orchestrator:
             #     max_instances=1,
             #     coalesce=True,
             # )
-=======
-            self.scheduler.add_job(
-                self.job_dm,
-                IntervalTrigger(minutes=12, jitter=90),
-                id="dm",
-                max_instances=1,
-                coalesce=True,
-            )
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
         # Re-schedule approved items when auto-approve is on
         self.scheduler.add_job(
             self.job_schedule_approved,

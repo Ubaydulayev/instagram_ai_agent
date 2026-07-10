@@ -28,10 +28,7 @@ from instagram_ai_agent.core.config import SESSIONS_DIR
 from instagram_ai_agent.core.logging_setup import get_logger
 from instagram_ai_agent.plugins import challenge as ch
 from instagram_ai_agent.plugins import device as dev
-<<<<<<< HEAD
 from .challenge import ChallengeNeedsManualCode
-=======
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
 
 log = get_logger(__name__)
 

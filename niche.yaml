@@ -243,14 +243,10 @@ human_mimic:
   caption_entropy_check: true
   aspect_ratio_check: true
   rotate_client: true
-competitors:
-- example_okentreyder
-- example_asror.inc
-- example_timseid
-- example_olgaxgold
+competitors: []
 reference_accounts:
 - example_okentreyder
-watch_target: example_okentreyder
+watch_target: null
 watch_targets: []
 rss_feeds: []
 hackernews_keywords: []

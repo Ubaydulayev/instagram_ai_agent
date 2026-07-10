@@ -174,7 +174,7 @@ OUTPUT JSON EXACTLY:
             prompt,
             _BrainstormResponse,
             system=system,
-            max_tokens=2048,
+            max_tokens=4096,
             temperature=0.85,
         )
     except Exception as e:

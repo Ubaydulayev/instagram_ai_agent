@@ -77,45 +77,29 @@ class Endpoint:
 #   Trinity is a final hedge. All are ≥26B params — the smallest model
 #   in this pool is ~13x larger than the ones the router likes to pick.
 _OR = "https://openrouter.ai/api/v1"
-<<<<<<< HEAD
 _ANTHROPIC = "https://api.anthropic.com/v1/"
 
 FREEFORM_CAPTION_CHAIN: list[Endpoint] = [
-        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=2048, temperature=0.2, supports_json_mode=False),
-=======
-
-FREEFORM_CAPTION_CHAIN: list[Endpoint] = [
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
+        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=4096, temperature=0.2, supports_json_mode=False),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "openrouter/free",
              max_tokens=1024, temperature=0.85),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "google/gemma-4-31b-it:free",
              max_tokens=1024, temperature=0.85),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "google/gemma-4-26b-a4b-it:free",
              max_tokens=1024, temperature=0.85),
-<<<<<<< HEAD
-    Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=2048, temperature=0.2, supports_json_mode=False),
+    Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=4096, temperature=0.2, supports_json_mode=False),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "nvidia/nemotron-3-super-120b-a12b:free",
-=======
-    Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "arcee-ai/trinity-large-preview:free",
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
              max_tokens=1024, temperature=0.85),
 ]
 
 FREEFORM_SCRIPT_CHAIN: list[Endpoint] = [
-<<<<<<< HEAD
-        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=2048, temperature=0.2, supports_json_mode=False),
-=======
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
+        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=4096, temperature=0.2, supports_json_mode=False),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "openrouter/free",
              max_tokens=2048, temperature=0.75),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "google/gemma-4-31b-it:free",
              max_tokens=2048, temperature=0.75),
-<<<<<<< HEAD
-    Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=2048, temperature=0.2, supports_json_mode=False),
+    Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=4096, temperature=0.2, supports_json_mode=False),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "nvidia/nemotron-3-super-120b-a12b:free",
-=======
-    Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "arcee-ai/trinity-large-preview:free",
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
              max_tokens=2048, temperature=0.75),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "google/gemma-4-26b-a4b-it:free",
              max_tokens=2048, temperature=0.75),
@@ -125,10 +109,7 @@ FREEFORM_SCRIPT_CHAIN: list[Endpoint] = [
 # /api/v1/models — the Gemma-4 :free SKUs and the openrouter/free router
 # advertise image support; Nemotron / MiniMax / Arcee / LFM are text-only.
 FREEFORM_VISION_CHAIN: list[Endpoint] = [
-<<<<<<< HEAD
-        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=2048, temperature=0.2, supports_json_mode=False),
-=======
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
+        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=4096, temperature=0.2, supports_json_mode=False),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "openrouter/free",
              max_tokens=1024, temperature=0.3),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY", "google/gemma-4-31b-it:free",
@@ -142,10 +123,7 @@ FREEFORM_VISION_CHAIN: list[Endpoint] = [
 # the task label still drives max_tokens / temperature defaults, but never
 # endpoint selection. Ordered reasoning-first.
 JSON_CHAIN: list[Endpoint] = [
-<<<<<<< HEAD
-        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=2048, temperature=0.2, supports_json_mode=False),
-=======
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
+        Endpoint("anthropic", _ANTHROPIC, "ANTHROPIC_API_KEY", "claude-haiku-4-5-20251001", max_tokens=4096, temperature=0.2, supports_json_mode=False),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY",
              "nvidia/nemotron-3-super-120b-a12b:free",
              max_tokens=2048, temperature=0.2),
@@ -159,11 +137,7 @@ JSON_CHAIN: list[Endpoint] = [
              "google/gemma-4-26b-a4b-it:free",
              max_tokens=2048, temperature=0.2),
     Endpoint("openrouter", _OR, "OPENROUTER_API_KEY",
-<<<<<<< HEAD
              "nvidia/nemotron-3-super-120b-a12b:free",
-=======
-             "arcee-ai/trinity-large-preview:free",
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
              max_tokens=2048, temperature=0.2),
 ]
 
@@ -394,16 +368,11 @@ async def generate(
     """Generate text for a task. Tries each endpoint in the chain until one succeeds."""
     chain = ROUTES[task]
     messages: list[dict[str, Any]] = []
-<<<<<<< HEAD
     lang_note = "IMPORTANT: Write all output text (captions, scripts, replies) in Russian (русский язык), regardless of any other instruction."
     if system:
         messages.append({"role": "system", "content": system + "\n\n" + lang_note})
     else:
         messages.append({"role": "system", "content": lang_note})
-=======
-    if system:
-        messages.append({"role": "system", "content": system})
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
     messages.append({"role": "user", "content": prompt})
 
     last_err: Exception | None = None
@@ -551,10 +520,7 @@ async def generate_json_model(
 
     enriched = (
         (system or "")
-<<<<<<< HEAD
         + "\nIMPORTANT: Write all text content in Russian (русский язык)."
-=======
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
         + "\nReturn the result via the provided tool. "
         + "Fill every required field. No prose commentary."
     ).strip()
@@ -663,10 +629,7 @@ async def generate_json(
     """
     enriched = (
         (system or "")
-<<<<<<< HEAD
         + "\nIMPORTANT: Write all text content in Russian (русский язык)."
-=======
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
         + "\nRespond with valid JSON only. No prose, no markdown fences, "
         + "no chain-of-thought. Start with { or [."
     ).strip()

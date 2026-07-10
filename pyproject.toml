@@ -94,12 +94,6 @@ dependencies = [
     # Object storage (optional; only used when R2 configured)
     "boto3>=1.35",
 ]
-<<<<<<< HEAD
-
-=======
-[tool.vercel]
-entrypoint = "src.instagram_ai_agent.cli:app"
->>>>>>> 83cc4d00d732e66f2a61a44a1a9097fea2c8c8f9
 [project.urls]
 Homepage = "https://github.com/alsk1992/instagram-ai-agent"
 Repository = "https://github.com/alsk1992/instagram-ai-agent"
