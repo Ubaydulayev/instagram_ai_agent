@@ -1,0 +1,260 @@
+niche: personal finance for people who hate spreadsheets Trading
+sub_topics:
+- budgeting
+- index investing
+- debt payoff
+- emergency fund money
+- gold
+- trading
+- self-realization
+target_audience: 'mid-career earners who never got taught money basics index investing,
+  debt payoff, emergency fundmoney, gold, t
+
+  rading, self-realization'
+commercial: true
+voice:
+  tone:
+  - direct
+  - numbers-first
+  - no hype dry humour
+  forbidden:
+  - get rich quick
+  - this one trick
+  - passive income optional
+  persona: someone who figured it out late and wants to save you the years' A young
+    trader reaches the top on his own.
+  cta_styles:
+  - save for later
+  - tag a mate
+  - follow for more follow for more
+aesthetic:
+  palette:
+  - '#0d1b2a'
+  - '#f8f8f2'
+  - '#7fb069'
+  heading_font: Archivo Black
+  body_font: Inter
+  lut: optional
+  watermark: optional
+  film_strength: medium
+hashtags:
+  core:
+  - personalfinance
+  - moneytips
+  - financialliteracy
+  growth:
+  - budgeting101
+  - moneymindset
+  - debtfree
+  long_tail:
+  - optinal
+  per_post: 15
+formats:
+  meme: 0.2833333333333333
+  quote_card: 0.14166666666666666
+  carousel: 0.2361111111111111
+  reel_stock: 0.18888888888888888
+  reel_ai: 0.0
+  photo: 0.0
+  human_photo: 0.15
+  story_carousel: 0.0
+stories:
+  story_quote: 0.39374999999999993
+  story_announcement: 0.28125
+  story_photo: 0.0
+  story_video: 0.225
+  story_human: 0.1
+human_photo:
+  enabled: true
+  model: flux-realism
+  model_fallbacks:
+  - flux
+  - turbo
+  diversity_pool:
+  - 30s man, short brown hair, lean build
+  - 20s woman, dark curly hair, athletic
+  - 40s man, grey stubble, stocky build
+  - 30s woman, short blonde bob, strong
+  - 50+ man, weathered face, long grey hair
+  - 20s man, shaved head, wiry
+  character:
+    enabled: true
+    name: XauusdBola
+    age_range: 30s
+    gender: man
+    ethnicity: unspecified
+    hair: short black hair, clean shaven
+    build: lean athletic
+    wardrobe_style: smart casual, blazer
+    vibe: confident and approachable
+    seed: 6050107
+    negative: ''
+music:
+  enabled: true
+  sources:
+  - local
+  - pixabay
+  - freesound
+  query_template: '{niche} instrumental upbeat'
+  duck_gain: 0.22
+  vo_gain: 1.0
+  fade_in_s: 0.4
+  fade_out_s: 0.8
+  max_duration_s: 60
+  genres:
+  - lofi
+  - ambient
+  - upbeat
+  - motivational
+  - cinematic
+  beat_window_s: 0.3
+  beat_min_scene_s: 0.8
+  sao_enabled: false
+  sao_license_acknowledged: false
+  sao_duration_s: 30
+  sao_steps: 8
+  sao_cfg_scale: 6.0
+  sao_device: auto
+  sao_prompt_override: ''
+  sao_seed: null
+captions:
+  style: karaoke
+  chunk_size: 4
+  karaoke_word_at_a_time: true
+  font_scale_peak: 1.18
+  margin_v_feed: 160
+  margin_v_story: 420
+  highlight_colour: null
+  prefer_whisperx: true
+finish:
+  enabled: true
+  upscale_factor: 2
+  face_restore: true
+  use_local: true
+  use_hf_fallback: false
+  hf_upscale_space: Nick088/Real-ESRGAN_Pytorch
+  hf_face_space: Xintao/GFPGAN
+  max_input_megapixels: 6.0
+hook_overlay:
+  enabled: true
+  duration_s: 2.0
+  fade_in_s: 0.2
+  fade_out_s: 0.25
+  font_scale: 0.062
+  y_ratio: 0.12
+  max_words: 8
+  max_chars_per_line: 22
+  max_lines: 3
+  box: true
+  box_alpha: 0.55
+  box_borderw: 28
+rag:
+  enabled: true
+  knowledge_dir: data/knowledge
+  chunk_max_chars: 520
+  chunk_overlap_chars: 60
+  retrieve_k: 3
+  embedding_provider: auto
+  local_model: BAAI/bge-small-en-v1.5
+  gemini_model: text-embedding-004
+  max_inject_chars: 900
+schedule:
+  posts_per_day: 2
+  stories_per_day: 3
+  best_hours_utc:
+  - 12
+  - 18
+  - 22
+budget:
+  likes: 150
+  follows: 25
+  unfollows: 25
+  comments: 15
+  dms: 0
+  story_views: 400
+safety:
+  require_review: true
+  dedup_hamming_threshold: 8
+  critic_min_score: 0.65
+  critic_max_regens: 3
+  caption_candidates: 3
+  image_candidates: 1
+  vision_critic: true
+  local_aesthetic: true
+  vision_top_k: 2
+  sleep_min_s: 3.0
+  sleep_max_s: 8.0
+  challenge_cooldown_hours: 24
+holidays_enabled: true
+holiday_country: US
+events_lookahead_days: 14
+events_calendar: []
+reddit_enabled: true
+reddit_subs: []
+reddit_posts_per_sub: 10
+reddit_min_score: 5
+reddit_lookback_hours: 24
+reel_repurpose:
+  enabled: false
+  min_reel_age_days: 7
+  max_reel_age_days: 60
+  max_slides: 5
+  template_variant: photo_caption
+highlights:
+  enabled: false
+  categories: []
+  max_writes_per_day: 10
+lora:
+  enabled: false
+  name: ''
+  trigger_word: ''
+  strength_model: 0.85
+  strength_clip: 0.85
+  base_model: flux-schnell
+controlnet:
+  enabled: false
+  mode: pose
+  reference_image: ''
+  model_name: ''
+  strength: 0.75
+  start_percent: 0.0
+  end_percent: 1.0
+  preprocessor_override: ''
+story_carousel:
+  slides: 6
+  seed: null
+  template_variant: photo_caption
+contrarian:
+  enabled: false
+  frequency: 0.15
+  intensity: moderate
+  avoid_topics:
+  - medical claims
+  - political candidates
+  - financial advice
+  - religious doctrine
+  - grief or death
+human_mimic:
+  pre_post_scroll: true
+  post_cooldown: true
+  comment_reply_delay: true
+  first_comment_hashtags: false
+  typing_delays: true
+  caption_entropy_check: true
+  aspect_ratio_check: true
+  rotate_client: true
+competitors:
+- example_okentreyder
+- example_asror.inc
+- example_timseid
+- example_olgaxgold
+reference_accounts:
+- example_okentreyder
+watch_target: example_okentreyder
+watch_targets: []
+rss_feeds: []
+hackernews_keywords: []
+devto_tags: []
+wiki_otd_enabled: false
+has_gpu: true
+language: en
